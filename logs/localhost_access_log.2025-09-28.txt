@@ -1,0 +1,7 @@
+0:0:0:0:0:0:0:1 - - [28/Sep/2025:20:41:54 -0300] "GET /servlet-project HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [28/Sep/2025:20:41:54 -0300] "GET /servlet-project/ HTTP/1.1" 200 3041
+0:0:0:0:0:0:0:1 - - [28/Sep/2025:20:42:03 -0300] "POST /servlet-project/saudacao HTTP/1.1" 400 3264
+0:0:0:0:0:0:0:1 - - [28/Sep/2025:20:42:23 -0300] "GET /servlet-project/index.html HTTP/1.1" 200 3041
+0:0:0:0:0:0:0:1 - - [28/Sep/2025:20:42:26 -0300] "POST /servlet-project/saudacao HTTP/1.1" 200 2783
+0:0:0:0:0:0:0:1 - - [28/Sep/2025:20:42:34 -0300] "POST /servlet-project/saudacao HTTP/1.1" 400 3264
+0:0:0:0:0:0:0:1 - - [28/Sep/2025:20:42:46 -0300] "POST /servlet-project/saudacao HTTP/1.1" 200 2783
